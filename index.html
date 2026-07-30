@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Astral Dental Care | Smile Brightly, Live Fully — Hyderabad</title>
-<meta name="description" content="Astral Dental Care in Hyderabad offers general, cosmetic and family dentistry with a gentle, modern approach. Book your appointment today.">
+<title>Astral Dental Care | Sparkle with Confidence — Hyderabad</title>
+<meta name="description" content="Astral Dental Care in Hyderabad — a multi-speciality dental clinic led by a lady doctor, offering complete dental care under one roof. Book your appointment today.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -115,6 +115,18 @@
     display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;align-items:center;
     position:relative;z-index:2;
   }
+  .lady-doc-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    background:rgba(201,160,61,0.12);
+    border:1px solid rgba(224,197,131,0.4);
+    padding:8px 16px 8px 8px;border-radius:100px;
+    margin-bottom:20px;
+  }
+  .lady-doc-badge .avatar{
+    width:26px;height:26px;border-radius:50%;background:var(--gold-soft);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .lady-doc-badge span{font-size:12.5px;font-weight:600;color:var(--gold-soft);letter-spacing:0.02em;}
   .hero h1{
     font-size:clamp(40px,5vw,64px);
     color:var(--ivory);
@@ -171,6 +183,30 @@
   .trustbar .wrap div{display:flex;align-items:center;gap:8px;}
   .trustbar .wrap div::before{content:"✦";color:var(--gold);font-size:11px;}
 
+  /* ---------- Offer banner ---------- */
+  .offer-banner{
+    background:linear-gradient(120deg, var(--ivory) 0%, var(--mint-pale) 100%);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:0;
+  }
+  .offer-inner{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;
+    padding:26px 32px;
+  }
+  .offer-left{display:flex;align-items:center;gap:16px;}
+  .offer-sun{width:44px;height:44px;flex-shrink:0;}
+  .offer-copy b{
+    display:block;font-family:'Fraunces',serif;font-size:19px;color:var(--navy-deep);font-weight:600;
+  }
+  .offer-copy span{font-size:13px;color:var(--charcoal-soft);}
+  .offer-pill{
+    display:flex;align-items:center;gap:10px;
+    background:var(--navy-deep);color:var(--ivory);
+    padding:10px 22px;border-radius:100px;
+  }
+  .offer-pill .pct{font-family:'Fraunces',serif;font-size:24px;color:var(--gold-soft);font-weight:600;}
+  .offer-pill span{font-size:11.5px;letter-spacing:0.06em;text-transform:uppercase;color:rgba(250,248,243,0.8);}
+
   /* ---------- Section basics ---------- */
   section{padding:96px 0;}
   .section-head{max-width:640px;margin-bottom:56px;}
@@ -181,14 +217,22 @@
   /* ---------- Services ---------- */
   .services{background:var(--mint-pale);}
   .service-grid{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
     background:var(--line);border:1px solid var(--line);
   }
   .service-card{
     background:var(--ivory);padding:34px 28px;
     transition:background 0.25s ease;
+    position:relative;
   }
   .service-card:hover{background:#fff;}
+  .service-num{
+    position:absolute;top:20px;right:24px;
+    width:24px;height:24px;border-radius:50%;
+    background:var(--gold);color:var(--navy-deeper);
+    font-size:12px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
   .service-icon{width:38px;height:38px;margin-bottom:20px;color:var(--teal);}
   .service-card h3{font-size:18px;margin-bottom:10px;font-weight:600;}
   .service-card p{font-size:14px;color:var(--charcoal-soft);}
@@ -284,6 +328,7 @@
     .contact-grid{grid-template-columns:1fr;}
     .form-row{grid-template-columns:1fr;}
     .foot-grid{grid-template-columns:1fr 1fr;}
+    .offer-inner{justify-content:center;text-align:center;}
   }
   @media (max-width:560px){
     .wrap{padding:0 20px;}
@@ -292,6 +337,7 @@
     .trustbar .wrap{flex-direction:column;gap:10px;}
     .foot-grid{grid-template-columns:1fr;}
     .foot-bottom{flex-direction:column;}
+    .service-grid{grid-template-columns:1fr;}
   }
 </style>
 </head>
@@ -343,12 +389,18 @@
     </svg>
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Astral Dental Care · Hyderabad</p>
+        <p class="eyebrow">Astral Dental Care · Multi-Speciality Clinic · Hyderabad</p>
+        <div class="lady-doc-badge">
+          <span class="avatar">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" fill="#123338"/><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="#123338"/></svg>
+          </span>
+          <span>Lady Doctor — Complete Dental Care, Under One Roof</span>
+        </div>
         <h1>Smile brightly,<br><em>live fully.</em></h1>
         <p class="lead">Gentle, modern dental care for every member of your family — from routine check-ups to complete smile makeovers, guided by a team that treats your comfort as seriously as your care.</p>
         <div class="hero-ctas">
           <a href="#contact" class="btn btn-gold">Book Your Appointment</a>
-          <a href="tel:+914012345678" class="btn btn-ghost-light">Call the Clinic</a>
+          <a href="tel:+918793323739" class="btn btn-ghost-light">Call the Clinic</a>
         </div>
         <div class="hero-meta">
           <div class="stat"><b>12+</b><span>Years serving Hyderabad</span></div>
@@ -383,62 +435,86 @@
     </div>
   </div>
 
+  <!-- SPECIAL OFFER BANNER -->
+  <div class="offer-banner">
+    <div class="wrap offer-inner">
+      <div class="offer-left">
+        <svg class="offer-sun" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="10" fill="#c9a03d"/>
+          <g stroke="#c9a03d" stroke-width="2" stroke-linecap="round">
+            <line x1="24" y1="2" x2="24" y2="8"/>
+            <line x1="24" y1="40" x2="24" y2="46"/>
+            <line x1="2" y1="24" x2="8" y2="24"/>
+            <line x1="40" y1="24" x2="46" y2="24"/>
+            <line x1="8.5" y1="8.5" x2="12.5" y2="12.5"/>
+            <line x1="35.5" y1="35.5" x2="39.5" y2="39.5"/>
+            <line x1="8.5" y1="39.5" x2="12.5" y2="35.5"/>
+            <line x1="35.5" y1="12.5" x2="39.5" y2="8.5"/>
+          </g>
+        </svg>
+        <div class="offer-copy">
+          <b>Special Offer — Limited Time</b>
+          <span>Special discount on all dental treatments. *T&amp;C apply.</span>
+        </div>
+      </div>
+      <div class="offer-pill">
+        <span class="pct">20% OFF</span>
+        <span>Up to</span>
+      </div>
+      <a href="#contact" class="btn btn-outline">Claim the Offer</a>
+    </div>
+  </div>
+
   <!-- SERVICES -->
   <section class="services" id="services">
     <div class="wrap">
       <div class="section-head center">
-        <p class="eyebrow" style="justify-content:center">What We Treat</p>
+        <p class="eyebrow" style="justify-content:center">Our Services</p>
         <h2>Complete dental care, under one roof</h2>
         <p>From your first cleaning to complex restorative work, every treatment is planned around your comfort, your time, and your smile goals.</p>
       </div>
       <div class="service-grid">
 
         <div class="service-card">
-          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M12 3c-3 0-5 2-5 5 0 2 .5 3.5 1 6 .4 1.8 1 5 2.5 5s1.5-3 1.5-5 .5-2 1-2 1 0 1 2 0 5 1.5 5 2.1-3.2 2.5-5c.5-2.5 1-4 1-6 0-3-2-5-5-5-1 0-1.5.5-2 .5s-1-.5-2-.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-          <h3>General Dentistry</h3>
-          <p>Check-ups, cleanings and fillings to keep everyday dental health on track.</p>
-        </div>
-
-        <div class="service-card">
+          <span class="service-num">1</span>
           <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M9 6l6 12M15 6l-6 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
           <h3>Root Canal Treatment</h3>
-          <p>Precise, single-sitting-where-possible root canal therapy to save your natural tooth.</p>
+          <p>Expert, precise root canals — often completed in a single sitting to save your natural tooth.</p>
         </div>
 
         <div class="service-card">
+          <span class="service-num">2</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M4 16c0-4 2-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M6 16v3M10 16v3M14 16v3M18 16v3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <h3>Dental Bridge</h3>
+          <p>Precise bridge work that restores your bite and fills gaps with a natural-looking finish.</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-num">3</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.4"/><path d="M6 12v3a2 2 0 0 0 2 2M18 12v3a2 2 0 0 1-2 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <h3>Orthodontic Braces &amp; Aligners</h3>
+          <p>The best ortho treatment options — traditional braces and clear aligners for teens and adults.</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-num">4</span>
           <svg class="service-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="4" stroke="currentColor" stroke-width="1.4"/><path d="M12 13v7M9 20h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
           <h3>Dental Implants</h3>
-          <p>Permanent, natural-looking implant solutions for single or multiple missing teeth.</p>
+          <p>Permanent, natural-looking tooth replacement for single or multiple missing teeth.</p>
         </div>
 
         <div class="service-card">
-          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M4 7h16v4a8 8 0 0 1-16 0V7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M4 7l2-3M20 7l-2-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-          <h3>Teeth Whitening</h3>
-          <p>Safe, in-clinic whitening that lifts stains without harming enamel.</p>
-        </div>
-
-        <div class="service-card">
-          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.4"/><path d="M6 12v3a2 2 0 0 0 2 2M18 12v3a2 2 0 0 1-2 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-          <h3>Braces &amp; Aligners</h3>
-          <p>Traditional braces and clear aligners for teens and adults, at every budget.</p>
-        </div>
-
-        <div class="service-card">
-          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M12 4c-4 0-7 2.5-7 6 0 4 3 6 3 9h8c0-3 3-5 3-9 0-3.5-3-6-7-6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-          <h3>Cosmetic Smile Design</h3>
-          <p>Veneers, bonding and full smile makeovers tailored to your face and features.</p>
-        </div>
-
-        <div class="service-card">
+          <span class="service-num">5</span>
           <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-          <h3>Pediatric Dentistry</h3>
-          <p>Friendly, patient care that helps children build confidence at the dentist.</p>
+          <h3>Pedo Dentistry</h3>
+          <p>Gentle, patient dental care for children that helps them build confidence at the dentist.</p>
         </div>
 
         <div class="service-card">
-          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-          <h3>Emergency Care</h3>
-          <p>Same-day appointments for dental pain, trauma and urgent repairs.</p>
+          <span class="service-num">6</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none"><path d="M6 10c0-1.5 1-2.5 2.5-2.5h7C17 7.5 18 8.5 18 10v3c0 3-2.5 6-6 6s-6-3-6-6v-3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8 7.5V6a4 4 0 0 1 8 0v1.5" stroke="currentColor" stroke-width="1.4"/></svg>
+          <h3>Periodontal Care</h3>
+          <p>Focused gum health and maintenance to protect the foundation of every healthy smile.</p>
         </div>
 
       </div>
@@ -469,7 +545,7 @@
         <ul class="why-list">
           <li>
             <span class="why-num">I.</span>
-            <div><h3>Unhurried consultations</h3><p>Every plan starts with time to listen — your concerns shape the treatment, not the clock.</p></div>
+            <div><h3>Led by a lady doctor</h3><p>Complete dental care under one roof, with a gentle approach many patients find puts them at ease.</p></div>
           </li>
           <li>
             <span class="why-num">II.</span>
@@ -529,11 +605,11 @@
 
           <div class="info-row">
             <svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.4"/></svg>
-            <div><b>Clinic Address</b><span>Plot No: 1682/A, Moiz Residency Ground Floor, Shastripuram Main Road Hyderabad, Telangana 500052</span></div>
+            <div><b>Clinic Address</b><span>Ground Floor, Opposite Romancy Hotel, Shastripuram Main Road, Shastri Puram, Hyderabad, Telangana 500052</span></div>
           </div>
           <div class="info-row">
             <svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M4 5c0 8 7 15 15 15l3-4-6-3-2 2c-3-1.5-5.5-4-7-7l2-2-3-6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-            <div><b>Phone</b><span>+91 9515818387 · +91 8793323739</span></div>
+            <div><b>Phone</b><span>+91 87933 23739 · +91 95158 18387</span></div>
           </div>
           <div class="info-row">
             <svg class="ic" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="m4 6 8 6 8-6" stroke="currentColor" stroke-width="1.4"/></svg>
@@ -545,8 +621,8 @@
             <div>
               <b>Clinic Hours</b>
               <div class="hours-table">
-                <div><span>Mon – Sat</span><span>9:30 AM – 8:00 PM</span></div>
-                <div><span>Sunday</span><span>10:00 AM – 2:00 PM</span></div>
+                <div><span>Mon – Sat</span><span>11:00 AM – 10:00 PM</span></div>
+                <div><span>Sunday</span><span>Closed</span></div>
               </div>
             </div>
           </div>
@@ -572,11 +648,11 @@
                 <select id="service">
                   <option>General check-up</option>
                   <option>Root canal treatment</option>
+                  <option>Dental bridge</option>
+                  <option>Orthodontic braces / aligners</option>
                   <option>Dental implants</option>
-                  <option>Teeth whitening</option>
-                  <option>Braces / aligners</option>
-                  <option>Cosmetic smile design</option>
-                  <option>Pediatric dentistry</option>
+                  <option>Pedo dentistry</option>
+                  <option>Periodontal care</option>
                   <option>Emergency / dental pain</option>
                 </select>
               </div>
@@ -606,7 +682,7 @@
     <div class="foot-grid">
       <div>
         <div class="foot-logo">Astral Dental Care</div>
-        <p>Modern, gentle dental care in the heart of Hyderabad. Smile brightly, live fully.</p>
+        <p>Multi-speciality dental clinic in Hyderabad, led by a lady doctor. Sparkle with confidence.</p>
       </div>
       <div>
         <h4>Explore</h4>
@@ -622,16 +698,17 @@
         <ul>
           <li><a href="#services">Root Canal Treatment</a></li>
           <li><a href="#services">Dental Implants</a></li>
-          <li><a href="#services">Braces &amp; Aligners</a></li>
-          <li><a href="#services">Emergency Care</a></li>
+          <li><a href="#services">Orthodontic Braces &amp; Aligners</a></li>
+          <li><a href="#services">Periodontal Care</a></li>
         </ul>
       </div>
       <div>
         <h4>Contact</h4>
         <ul>
-          <li>Plot No: 1682/A, Moiz Residency Ground Floor</li>
-          <li>Hyderabad, Telangana 500052</li>
+          <li>Ground Floor, Opposite Romancy Hotel</li>
+          <li>Shastripuram Main Road, Hyderabad 500052</li>
           <li>+91 87933 23739</li>
+          <li>Mon–Sat 11 AM–10 PM · Sun Closed</li>
         </ul>
       </div>
     </div>
